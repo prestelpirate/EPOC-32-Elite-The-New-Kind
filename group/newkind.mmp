@@ -1,0 +1,24 @@
+// newkind.mmp - Elite: The New Kind for EPOC32 (Psion ER5, StrongARM), console-style exe
+TARGET		newkind.exe
+TARGETTYPE	exe
+UID		0x01000a00 0x10005a47
+EPOCSTACKSIZE	0x20000
+EPOCHEAPSIZE	0x100000 0x800000
+
+PROJECT		newkind
+SUBPROJECT	src
+SOURCE		docked.c elite.c intro.c missions.c options.c pilot.c planet.c random.c
+SOURCE		shipdata.c shipface.c space.c stars.c swat.c threed.c trade.c vector.c file.c
+SOURCE		nk_gfx.c nk_main.c nk_kbd.c nk_sound.c
+
+SUBPROJECT	epoc
+SOURCE		epocwin.cpp epocsnd.cpp
+
+SUBPROJECT	compat
+SOURCE		compat.c
+
+USERINCLUDE	\newkind\src \newkind\epoc
+SYSTEMINCLUDE	\newkind\compat \epoc32\include\libc \epoc32\include
+
+LIBRARY		ecrt0.o
+LIBRARY		estlib.lib euser.lib efsrv.lib ws32.lib gdi.lib fbscli.lib esound.lib

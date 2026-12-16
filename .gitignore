@@ -1,0 +1,13 @@
+dist/
+*.log
+group/*.marm
+group/cxxflags.local.sed
+*.zip
+launcher/dist/
+launcher/group/*.marm
+launcher/group/newkind.mmp
+launcher/src/newkind.rss
+__pycache__/
+*.pyc
+*.orig
+*.new

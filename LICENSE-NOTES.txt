@@ -1,0 +1,31 @@
+Elite: The New Kind for EPOC32 - provenance and licence notes
+==============================================================
+
+Game source
+  "Elite - The New Kind" (release 1.0, 22 July 2001) was re-engineered in C by Christian J. Pinder
+  (http://www.newkind.co.uk, christian@newkind.co.uk) from the BBC disk version of Elite.
+  The original Elite is copyright (C) Ian Bell and David Braben 1984.
+  The source distribution this port started from carries no licence file; each file's header names
+  Pinder as the author and Bell & Braben as the original authors.
+  The game source in src/ (every file except nk_gfx.c, nk_main.c, nk_kbd.c, nk_sound.c and nkplat.h),
+  with the changes listed in the README, is Pinder's work. No licence for it is granted here beyond what
+  its authors have given.
+
+Game data included in this repository
+  data/nk.pal, scanner.raw, nk.spr, font1.fnt and font2.fnt are converted, unmodified pixel data from
+  elite.dat (fonts, sprites) and scanner.bmp (scanner panel, palette) of the New Kind distribution,
+  produced by tools/make_assets.py.
+  data/sound/*.al are the New Kind sound effects (14 .wav files) and the two tunes (theme.mid and
+  danube.mid, rendered with a General MIDI sound font), converted to 8 kHz A-law by tools/make_sound.py.
+  The Elite theme was composed by Aidan Bell; The Blue Danube by Johann Strauss.
+  All of this is the same artwork and audio, under the same unstated terms, in converted form.
+
+Anti-aliased line and circle routines
+  src/nk_gfx.c keeps T. Harte's anti-aliasing code from the original alg_gfx.c (integer arithmetic).
+
+Port code (new in this port)
+  epoc/, compat/, src/nk_gfx.c, src/nk_main.c, src/nk_kbd.c, src/nk_sound.c, src/nkplat.h, launcher/,
+  icon/, tools/, tests/, build.sh and package.sh are released under the GNU GPL v3 or later.
+  This applies to the port code only, not to the game, its source, its artwork or its sound.
+
+If you are the rights holder of New Kind or Elite and want any of this removed or relicensed, say so.
