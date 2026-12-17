@@ -30,6 +30,7 @@ Taken on a Psion netBook, 640 x 480.
 *The short range chart.*
 
 The screenshots are EPOC multi-bitmap files converted to JPEG with `tools/mbm2jpg.py`.
+
 ## Installing
 
 1. Extract the zip **to the root of a CompactFlash card** (or copy its contents to the root of the C: drive).
