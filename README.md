@@ -13,6 +13,23 @@ Version **1.0**. Tested on a Psion netBook and a Series 7.
 - Sound effects and both tunes (the Elite theme and The Blue Danube), each switchable in Game Settings.
 - An icon on the Extras bar.
 
+## Screenshots
+
+Taken on a Psion netBook, 640 x 480.
+
+![The title screen: the rotating Cobra Mk III and the Load New Commander prompt](docs/screenshots/main-screen.jpg)
+
+*The title screen with the rotating ship. The horizontal band of broken pixels above the caption is in the captured image; it is not part of the game's title screen. I don't know whether the screen-capture tool or the game causes it.*
+
+![The market prices screen at Lave](docs/screenshots/market.jpg)
+
+*Market prices at Lave.*
+
+![The short range chart centred on Lave](docs/screenshots/short-range.jpg)
+
+*The short range chart.*
+
+The screenshots are EPOC multi-bitmap files converted to JPEG with `tools/mbm2jpg.py`.
 ## Installing
 
 1. Extract the zip **to the root of a CompactFlash card** (or copy its contents to the root of the C: drive).
@@ -136,8 +153,9 @@ only by the two optional data steps.
 | `launcher/` | The generic `.app` launcher with this game's UID (`0x10005a47`) |
 | `icon/` | `make_icon.py` renders the Cobra Mk III from `cobra3.json` (the points and edges from `shipdata.c`); `aif.py` writes `newkind.aif` |
 | `data/` | Converted artwork and sound, and `newkind.cfg.default` |
-| `tools/` | `make_assets.py`, `make_sound.py`, `check_imports.py` |
+| `tools/` | `make_assets.py`, `make_sound.py`, `check_imports.py`, `mbm2jpg.py` (EPOC screenshot to JPEG) |
 | `tests/` | The off-device tests above |
+| `docs/screenshots/` | The screenshots shown above |
 
 ### Porting notes
 
