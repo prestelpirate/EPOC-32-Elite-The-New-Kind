@@ -19,7 +19,7 @@ Taken on a Psion netBook, 640 x 480.
 
 ![The title screen: the rotating Cobra Mk III and the Load New Commander prompt](docs/screenshots/main-screen.jpg)
 
-*The title screen with the rotating ship. In the capture, 29 rows of pixels (rows 301 to 329) were corrupted, which hid the "Original Game (C) I.Bell & D.Braben." line and part of the border on both sides. Those rows were rebuilt from the game's own rendering of the same screen, with the same palette. The rest of the image is unaltered.*
+*Title screen with the rotating Cobra Mk3.*
 
 ![The market prices screen at Lave](docs/screenshots/market.jpg)
 
@@ -27,7 +27,7 @@ Taken on a Psion netBook, 640 x 480.
 
 ![The short range chart centred on Lave](docs/screenshots/short-range.jpg)
 
-*The short range chart.*
+*The short range hyperspace chart.*
 
 The screenshots are EPOC multi-bitmap files converted to JPEG with `tools/mbm2jpg.py`.
 
